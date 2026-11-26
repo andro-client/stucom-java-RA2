@@ -1,4 +1,4 @@
-# STUCOM Java – RA1 i RA3
+# STUCOM Java – RA2
 
 Repositori per a les tasques, exàmens i simulacres de Java de **RA2**.\
 MP0485 (Programació) a STUCOM.
